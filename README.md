@@ -74,10 +74,4 @@ Simply signing up, viewing a demo, or connecting an app won't count as activatio
 - **GitHub:** To document the work and share the project.
 
 
-## What I hope to achieve
-
-By the end of this project, I want to have more than a dashboard full of numbers.
-
-I want to be able to explain what is happening in the business, identify opportunities for growth, support my recommendations with data, and think through what I would test next.
-
-**A note on the data:** Meetly AI is a fictional product, and the dataset and resulting findings will be synthetic. This is an independent portfolio project, not an analysis of a real company's performance.
+**A note on the data:** Meetly AI is a fictional product, and the dataset and resulting findings will be synthetic.
